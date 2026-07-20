@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.env
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+KIRO PHOTO/temp_grid.png
+KIRO PHOTO/outputs/*.png
+!KIRO PHOTO/outputs/.gitkeep

@@ -1,0 +1,19 @@
+{
+  "watch_folder": "./KIRO PHOTO",
+  "output_folder": "./KIRO PHOTO/outputs",
+  "valid_extensions": [".jpg", ".jpeg", ".png"],
+  "debounce_seconds": 2,
+  "api": {
+    "provider": "bedrock",
+    "region": "us-east-1",
+    "model_id": "stability.stable-diffusion-xl-v1",
+    "aws_access_key_id": "YOUR_AWS_ACCESS_KEY_ID",
+    "aws_secret_access_key": "YOUR_AWS_SECRET_ACCESS_KEY"
+  },
+  "generation": {
+    "prompt": "A seamless, high-end photorealistic product shot integrated beautifully into a lush Gardens by the Bay aesthetic. Soft, dreamy pastel color palette, cinematic lighting, hyper-detailed architectural elements resembling supertrees and glass domes blended naturally with the input items.",
+    "denoising_strength": 0.55,
+    "output_width": 1024,
+    "output_height": 1024
+  }
+}
